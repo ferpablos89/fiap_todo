@@ -1,0 +1,11 @@
+.pending {
+  color: blueviolet;
+}
+
+.tasks {
+  background-color: #ccc;
+}
+
+.container {
+  display: flex;
+}
